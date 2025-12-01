@@ -1,0 +1,10 @@
+langchain
+langgraph
+crewai
+autogen-agentchat
+llama-index
+streamlit
+python-dotenv
+sqlalchemy
+sentence-transformers
+langchain-groq
